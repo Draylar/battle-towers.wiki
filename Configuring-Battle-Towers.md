@@ -14,6 +14,6 @@ Battle Towers can be configured through the config file located at `config/battl
 
 `towerSpacing` | `32` - the rough maximum distance, in chunks, between Battle Towers. Once this distance is reached from the nearest tower, the world generator will strongly attempt to place new towers.
 
-`towerSeparation` | `24` - the rough minimum distance, in chunks, between Battle Towers. This **must** be lower than `towerSpacing`.
+`towerSeparation` | `24` - the rough minimum distance, in chunks, between Battle Towers. This **must** be lower than towerSpacing.
 
 `maxHeight` | `125` - maximum y-value for Battle Tower bases to spawn at. This will prevent towers from clipping at the build limit when mountainous terrain mods are installed. 
